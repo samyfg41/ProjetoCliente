@@ -1,4 +1,4 @@
-package br.com.fiap;
+package br.com.fiap.beans;
 
 public class Cliente {
 
@@ -70,12 +70,11 @@ public class Cliente {
 
     @Override
     public String toString() {
-        return "Cliente{" +
-                "nome='" + nome + '\'' +
-                ", cpf='" + cpf + '\'' +
-                ", numeroCelular='" + numeroCelular + '\'' +
-                ", idade=" + idade +
-                ", renda=" + renda +
-                '}';
+        return "Cliente" +
+                "\nNome='" + nome + '\'' +
+                "\nCpf='" + cpf + '\'' +
+                "\nNúmero de Celular='" + numeroCelular + '\'' +
+                "\nIdade=" + idade +
+                "\nRenda=" + renda;
     }
 }
